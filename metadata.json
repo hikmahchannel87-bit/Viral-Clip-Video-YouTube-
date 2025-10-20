@@ -1,0 +1,5 @@
+{
+  "name": "Viral Clip Video YouTube V.0.6",
+  "description": "An intelligent tool that analyzes YouTube video transcripts to identify and rank the top 10 most viral-worthy moments for social media clips. It provides detailed scoring and rationale to help creators maximize engagement.",
+  "requestFramePermissions": []
+}
